@@ -1,4 +1,4 @@
-﻿USE PTIT_QLSV;
+USE PTIT_QLSV;
 GO
 
 --1. Insert CoSo — 6 cơ sở
@@ -95,31 +95,31 @@ INSERT INTO HeDaoTao (MaHe, TenHe) VALUES
 --5. Insert LopHanhChinh 
 INSERT INTO LopHanhChinh (MaLop, TenLop, MaNganh, MaKhoaHoc, MaHe) VALUES
 -- Khóa D23 (SV sinh 2005) – Hà Nội
-('L01', N'D23CQCNTT01-HN', 'CNTT',    'D23', 'CQ'),
-('L02', N'D23CQATTT01-HN', 'ATTT',    'D23', 'CQ'),
+('L01', N'D23CQCNTT01-HN', 'CNTT',    'D23'),
+('L02', N'D23CQATTT01-HN', 'ATTT',    'D23'),
 -- Khóa D23 – Hưng Yên
-('L03', N'D23CQCNTT01-HY', 'CNTTHY',  'D23', 'CQ'),
+('L03', N'D23CQCNTT01-HY', 'CNTTHY',  'D23'),
 -- Khóa D23 – Bắc Ninh
-('L04', N'D23CQCNTT01-BN', 'CNTTBN',  'D23', 'CQ'),
-('L05', N'D23CQQTKD01-BN', 'QTKDBN',  'D23', 'CQ'),
+('L04', N'D23CQCNTT01-BN', 'CNTTBN',  'D23'),
+('L05', N'D23CQQTKD01-BN', 'QTKDBN',  'D23'),
 -- Khóa D23 – Tp. HCM
-('L06', N'D23CQCNTT01-HCM','CNTTHCM', 'D23', 'CQ'),
-('L07', N'D23CQQTKD01-HCM','QTKDHCM', 'D23', 'CQ'),
+('L06', N'D23CQCNTT01-HCM','CNTTHCM', 'D23'),
+('L07', N'D23CQQTKD01-HCM','QTKDHCM', 'D23'),
 -- Khóa D23 – Bình Dương
-('L08', N'D23CQCNTT01-BD', 'CNTTBD',  'D23', 'CQ'),
+('L08', N'D23CQCNTT01-BD', 'CNTTBD',  'D23'),
 -- Khóa D23 – Ninh Bình
-('L09', N'D23CQCNTT01-NB', 'CNTTNB',  'D23', 'CQ'),
+('L09', N'D23CQCNTT01-NB', 'CNTTNB',  'D23'),
 -- Khóa D24 (SV sinh 2006) – Hà Nội
-('L10', N'D24CQCNTT01-HN', 'CNTT',    'D24', 'CQ'),
-('L11', N'D24CQATTT01-HN', 'ATTT',    'D24', 'CQ'),
-('L12', N'D24CQKHMT01-HN', 'KHMT',    'D24', 'CQ'),
-('L13', N'D24CQTTNT01-HN', 'TTNT',    'D24', 'CQ'),
+('L10', N'D24CQCNTT01-HN', 'CNTT',    'D24'),
+('L11', N'D24CQATTT01-HN', 'ATTT',    'D24'),
+('L12', N'D24CQKHMT01-HN', 'KHMT',    'D24'),
+('L13', N'D24CQTTNT01-HN', 'TTNT',    'D24'),
 -- Khóa D24 – Hưng Yên
-('L14', N'D24CQCNTT01-HY', 'CNTTHY',  'D24', 'CQ'),
+('L14', N'D24CQCNTT01-HY', 'CNTTHY',  'D24'),
 -- Khóa D24 – Tp. HCM
-('L15', N'D24CQCNTT01-HCM','CNTTHCM', 'D24', 'CQ'),
+('L15', N'D24CQCNTT01-HCM','CNTTHCM', 'D24'),
 -- Khóa D24 – Ninh Bình
-('L16', N'D24CQCNTT01-NB', 'CNTTNB',  'D24', 'CQ');
+('L16', N'D24CQCNTT01-NB', 'CNTTNB',  'D24');
 
 --7. Insert MonHoc
 INSERT INTO MonHoc (MaMon, TenMon, SoTinChi) VALUES
@@ -150,109 +150,109 @@ INSERT INTO MonHoc (MaMon, TenMon, SoTinChi) VALUES
 --   23 = khóa D23 (sinh 2005), 24 = khóa D24 (sinh 2006)
 --   DCCN = CNTT, DCAT = ATTT, DCKH = KHMT, DCTT = TTNT, DCQT = QTKD
 INSERT INTO SinhVien
-  (MaSV, HoTen, NgaySinh, GioiTinh, Email, DienThoai, DiaChi, MaLop, MaHe)
+  (MaSV, HoTen, NgaySinh, GioiTinh, Email, DienThoai, DiaChi, MaLop)
 VALUES
 -- Lớp L01 – D23 CNTT Hà Nội → B23DCCN + STT
 ('B23DCCN001', N'Nguyễn Văn An',   '2005-03-12', N'Nam',
   'an.nv.b23dccn001@stu.ptit.edu.vn', '0912345601',
-  N'Số 15 Phố Huế, Phường Nguyễn Du, Quận Hai Bà Trưng, Hà Nội', 'L01', 'CQ'),
+  N'Số 15 Phố Huế, Phường Nguyễn Du, Quận Hai Bà Trưng, Hà Nội', 'L01'),
 ('B23DCCN002', N'Trần Thị Bình',   '2005-07-22', N'Nữ',
   'binh.tt.b23dccn002@stu.ptit.edu.vn', '0978654321',
-  N'Số 8 Đường Láng, Phường Láng Thượng, Quận Đống Đa, Hà Nội', 'L01', 'CQ'),
+  N'Số 8 Đường Láng, Phường Láng Thượng, Quận Đống Đa, Hà Nội', 'L01'),
 ('B23DCCN003', N'Lê Quang Cường',  '2005-11-05', N'Nam',
   'cuong.lq.b23dccn003@stu.ptit.edu.vn', '0356781234',
-  N'Số 42 Đường Giải Phóng, Phường Đồng Tâm, Quận Hai Bà Trưng, Hà Nội', 'L01', 'CQ'),
+  N'Số 42 Đường Giải Phóng, Phường Đồng Tâm, Quận Hai Bà Trưng, Hà Nội', 'L01'),
 
 -- Lớp L02 – D23 ATTT Hà Nội → B23DCAT + STT
 ('B23DCAT001', N'Phạm Thị Dung',   '2005-04-18', N'Nữ',
   'dung.pt.b23dcat001@stu.ptit.edu.vn', '0867123456',
-  N'Số 3 Ngõ 12 Phố Khâm Thiên, Phường Khâm Thiên, Quận Đống Đa, Hà Nội', 'L02', 'CQ'),
+  N'Số 3 Ngõ 12 Phố Khâm Thiên, Phường Khâm Thiên, Quận Đống Đa, Hà Nội', 'L02'),
 ('B23DCAT002', N'Hoàng Văn Em',    '2005-09-30', N'Nam',
   'em.hv.b23dcat002@stu.ptit.edu.vn', '0909876543',
-  N'Số 77 Phố Bạch Mai, Phường Bạch Mai, Quận Hai Bà Trưng, Hà Nội', 'L02', 'CQ'),
+  N'Số 77 Phố Bạch Mai, Phường Bạch Mai, Quận Hai Bà Trưng, Hà Nội', 'L02'),
 
 -- Lớp L03 – D23 CNTT Hưng Yên → B23DCCN + STT (dải riêng mỗi lớp)
 ('B23DCCN004', N'Nguyễn Thị Hà',   '2005-02-14', N'Nữ',
   'ha.nt.b23dccn004@stu.ptit.edu.vn', '0346789012',
-  N'Số 20 Phố Trần Hưng Đạo, Phường Quang Trung, Thành phố Hưng Yên, Tỉnh Hưng Yên', 'L03', 'CQ'),
+  N'Số 20 Phố Trần Hưng Đạo, Phường Quang Trung, Thành phố Hưng Yên, Tỉnh Hưng Yên', 'L03'),
 ('B23DCCN005', N'Vũ Minh Hùng',    '2005-06-25', N'Nam',
   'hung.vm.b23dccn005@stu.ptit.edu.vn', '0789012345',
-  N'Số 5 Đường Phù Cừ, Phường Hiến Nam, Thành phố Hưng Yên, Tỉnh Hưng Yên', 'L03', 'CQ'),
+  N'Số 5 Đường Phù Cừ, Phường Hiến Nam, Thành phố Hưng Yên, Tỉnh Hưng Yên', 'L03'),
 
 -- Lớp L04 – D23 CNTT Bắc Ninh → B23DCCN + STT
 ('B23DCCN006', N'Đỗ Thị Kim',      '2005-08-09', N'Nữ',
   'kim.dt.b23dccn006@stu.ptit.edu.vn', '0912008765',
-  N'Số 33 Phố Lý Thái Tổ, Phường Suối Hoa, Thành phố Bắc Ninh, Tỉnh Bắc Ninh', 'L04', 'CQ'),
+  N'Số 33 Phố Lý Thái Tổ, Phường Suối Hoa, Thành phố Bắc Ninh, Tỉnh Bắc Ninh', 'L04'),
 ('B23DCCN007', N'Bùi Văn Lâm',     '2005-12-01', N'Nam',
   'lam.bv.b23dccn007@stu.ptit.edu.vn', '0378451236',
-  N'Số 9 Đường Nguyễn Gia Thiều, Phường Vũ Ninh, Thành phố Bắc Ninh, Tỉnh Bắc Ninh', 'L04', 'CQ'),
+  N'Số 9 Đường Nguyễn Gia Thiều, Phường Vũ Ninh, Thành phố Bắc Ninh, Tỉnh Bắc Ninh', 'L04'),
 
 -- Lớp L05 – D23 QTKD Bắc Ninh → B23DCQT + STT
 ('B23DCQT001', N'Trịnh Thị Mai',   '2005-05-20', N'Nữ',
   'mai.tt.b23dcqt001@stu.ptit.edu.vn', '0857321654',
-  N'Số 17 Phố Hàn Thuyên, Phường Ninh Xá, Thành phố Bắc Ninh, Tỉnh Bắc Ninh', 'L05', 'CQ'),
+  N'Số 17 Phố Hàn Thuyên, Phường Ninh Xá, Thành phố Bắc Ninh, Tỉnh Bắc Ninh', 'L05'),
 
 -- Lớp L06 – D23 CNTT Tp. HCM → C23DCCN + STT
 ('C23DCCN001', N'Đinh Văn Nam',    '2005-01-17', N'Nam',
   'nam.dv.c23dccn001@stu.ptit.edu.vn', '0938765432',
-  N'Số 48 Đường Đinh Tiên Hoàng, Phường Đa Kao, Quận 1, Thành phố Hồ Chí Minh', 'L06', 'CQ'),
+  N'Số 48 Đường Đinh Tiên Hoàng, Phường Đa Kao, Quận 1, Thành phố Hồ Chí Minh', 'L06'),
 ('C23DCCN002', N'Lý Thị Oanh',     '2005-10-03', N'Nữ',
   'oanh.lt.c23dccn002@stu.ptit.edu.vn', '0765432109',
-  N'Số 12 Đường Nguyễn Thị Minh Khai, Phường Bến Thành, Quận 1, Thành phố Hồ Chí Minh', 'L06', 'CQ'),
+  N'Số 12 Đường Nguyễn Thị Minh Khai, Phường Bến Thành, Quận 1, Thành phố Hồ Chí Minh', 'L06'),
 
 -- Lớp L07 – D23 QTKD Tp. HCM → C23DCQT + STT
 ('C23DCQT001', N'Ngô Văn Phúc',    '2005-03-28', N'Nam',
   'phuc.nv.c23dcqt001@stu.ptit.edu.vn', '0899001122',
-  N'Số 6 Đường Lê Văn Sỹ, Phường 13, Quận 3, Thành phố Hồ Chí Minh', 'L07', 'CQ'),
+  N'Số 6 Đường Lê Văn Sỹ, Phường 13, Quận 3, Thành phố Hồ Chí Minh', 'L07'),
 
 -- Lớp L08 – D23 CNTT Bình Dương → C23DCCN + STT
 ('C23DCCN003', N'Phan Thị Quỳnh',  '2005-07-11', N'Nữ',
   'quynh.pt.c23dccn003@stu.ptit.edu.vn', '0705678901',
-  N'Số 22 Đường Cách Mạng Tháng Tám, Phường Phú Cường, Thành phố Thủ Dầu Một, Tỉnh Bình Dương', 'L08', 'CQ'),
+  N'Số 22 Đường Cách Mạng Tháng Tám, Phường Phú Cường, Thành phố Thủ Dầu Một, Tỉnh Bình Dương', 'L08'),
 ('C23DCCN004', N'Cao Văn Sơn',     '2005-11-19', N'Nam',
   'son.cv.c23dccn004@stu.ptit.edu.vn', '0812345987',
-  N'Số 10 Đường Trần Văn Ơn, Phường Hiệp Thành, Thành phố Thủ Dầu Một, Tỉnh Bình Dương', 'L08', 'CQ'),
+  N'Số 10 Đường Trần Văn Ơn, Phường Hiệp Thành, Thành phố Thủ Dầu Một, Tỉnh Bình Dương', 'L08'),
 
 -- Lớp L09 – D23 CNTT Ninh Bình → B23DCCN + STT
 ('B23DCCN008', N'Lê Thị Thảo',     '2005-04-07', N'Nữ',
   'thao.lt.b23dccn008@stu.ptit.edu.vn', '0965432187',
-  N'Số 5 Phường Nam Thành, Thành phố Ninh Bình, Tỉnh Ninh Bình', 'L09', 'CQ'),
+  N'Số 5 Phường Nam Thành, Thành phố Ninh Bình, Tỉnh Ninh Bình', 'L09'),
 ('B23DCCN009', N'Nguyễn Văn Tuấn', '2005-08-14', N'Nam',
   'tuan.nv.b23dccn009@stu.ptit.edu.vn', '0356012345',
-  N'Số 30 Phường Thanh Bình, Thành phố Ninh Bình, Tỉnh Ninh Bình', 'L09', 'CQ'),
+  N'Số 30 Phường Thanh Bình, Thành phố Ninh Bình, Tỉnh Ninh Bình', 'L09'),
 
 -- Lớp L10 – D24 CNTT Hà Nội → B24DCCN + STT
 ('B24DCCN001', N'Trần Minh Uy',    '2006-02-22', N'Nam',
   'uy.tm.b24dccn001@stu.ptit.edu.vn', '0918234567',
-  N'Số 55 Phố Kim Mã, Phường Kim Mã, Quận Ba Đình, Hà Nội', 'L10', 'CQ'),
+  N'Số 55 Phố Kim Mã, Phường Kim Mã, Quận Ba Đình, Hà Nội', 'L10'),
 ('B24DCCN002', N'Phạm Thị Vân',    '2006-06-30', N'Nữ',
   'van.pt.b24dccn002@stu.ptit.edu.vn', '0345671890',
-  N'Số 18 Phố Đội Cấn, Phường Đội Cấn, Quận Ba Đình, Hà Nội', 'L10', 'CQ'),
+  N'Số 18 Phố Đội Cấn, Phường Đội Cấn, Quận Ba Đình, Hà Nội', 'L10'),
 
 -- Lớp L11 – D24 ATTT Hà Nội → B24DCAT + STT
 ('B24DCAT001', N'Đặng Văn Xuân',   '2006-09-05', N'Nam',
   'xuan.dv.b24dcat001@stu.ptit.edu.vn', '0789345612',
-  N'Số 7 Ngõ 30 Phố Tây Sơn, Phường Quang Trung, Quận Đống Đa, Hà Nội', 'L11', 'CQ'),
+  N'Số 7 Ngõ 30 Phố Tây Sơn, Phường Quang Trung, Quận Đống Đa, Hà Nội', 'L11'),
 
 -- Lớp L12 – D24 KHMT Hà Nội → B24DCKH + STT
 ('B24DCKH001', N'Hoàng Thị Yến',   '2006-01-15', N'Nữ',
   'yen.ht.b24dckh001@stu.ptit.edu.vn', '0971234560',
-  N'Số 99 Phố Trần Duy Hưng, Phường Trung Hoà, Quận Cầu Giấy, Hà Nội', 'L12', 'CQ'),
+  N'Số 99 Phố Trần Duy Hưng, Phường Trung Hoà, Quận Cầu Giấy, Hà Nội', 'L12'),
 
 -- Lớp L13 – D24 TTNT Hà Nội → B24DCTT + STT
 ('B24DCTT001', N'Bùi Trung Hiếu',  '2006-05-08', N'Nam',
   'hieu.bt.b24dctt001@stu.ptit.edu.vn', '0853456789',
-  N'Số 14 Phố Cầu Giấy, Phường Dịch Vọng, Quận Cầu Giấy, Hà Nội', 'L13', 'CQ'),
+  N'Số 14 Phố Cầu Giấy, Phường Dịch Vọng, Quận Cầu Giấy, Hà Nội', 'L13'),
 
 -- Lớp L14 – D24 CNTT Hưng Yên → B24DCCN + STT
 ('B24DCCN003', N'Nguyễn Thị Hoa',  '2006-11-27', N'Nữ',
   'hoa.nt.b24dccn003@stu.ptit.edu.vn', '0399870123',
-  N'Số 16 Phố Ngô Quyền, Phường Hồng Châu, Thành phố Hưng Yên, Tỉnh Hưng Yên', 'L14', 'CQ'),
+  N'Số 16 Phố Ngô Quyền, Phường Hồng Châu, Thành phố Hưng Yên, Tỉnh Hưng Yên', 'L14'),
 
 -- Lớp L15 – D24 CNTT Tp. HCM → C24DCCN + STT
 ('C24DCCN001', N'Trần Quốc Khánh', '2006-03-19', N'Nam',
   'khanh.tq.c24dccn001@stu.ptit.edu.vn', '0706543210',
-  N'Số 88 Đường Võ Thị Sáu, Phường Võ Thị Sáu, Quận 3, Thành phố Hồ Chí Minh', 'L15', 'CQ');
+  N'Số 88 Đường Võ Thị Sáu, Phường Võ Thị Sáu, Quận 3, Thành phố Hồ Chí Minh', 'L15');
 
 --8. Insert HocKy 
 INSERT INTO HocKy (MaHocKy, NamHoc, KySo) VALUES

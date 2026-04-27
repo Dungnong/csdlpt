@@ -95,31 +95,31 @@ INSERT INTO HeDaoTao (MaHe, TenHe) VALUES
 --5. Insert LopHanhChinh 
 INSERT INTO LopHanhChinh (MaLop, TenLop, MaNganh, MaKhoaHoc, MaHe) VALUES
 -- Khóa D23 (SV sinh 2005) – Hà Nội
-('L01', N'D23CQCNTT01-HN', 'CNTT',    'D23'),
-('L02', N'D23CQATTT01-HN', 'ATTT',    'D23'),
+('L01', N'D23CQCNTT01-HN', 'CNTT',    'D23', 'CQ'),
+('L02', N'D23CQATTT01-HN', 'ATTT',    'D23', 'CQ'),
 -- Khóa D23 – Hưng Yên
-('L03', N'D23CQCNTT01-HY', 'CNTTHY',  'D23'),
+('L03', N'D23CQCNTT01-HY', 'CNTTHY',  'D23', 'CQ'),
 -- Khóa D23 – Bắc Ninh
-('L04', N'D23CQCNTT01-BN', 'CNTTBN',  'D23'),
-('L05', N'D23CQQTKD01-BN', 'QTKDBN',  'D23'),
+('L04', N'D23CQCNTT01-BN', 'CNTTBN',  'D23', 'CQ'),
+('L05', N'D23CQQTKD01-BN', 'QTKDBN',  'D23', 'CQ'),
 -- Khóa D23 – Tp. HCM
-('L06', N'D23CQCNTT01-HCM','CNTTHCM', 'D23'),
-('L07', N'D23CQQTKD01-HCM','QTKDHCM', 'D23'),
+('L06', N'D23CQCNTT01-HCM','CNTTHCM', 'D23', 'CQ'),
+('L07', N'D23CQQTKD01-HCM','QTKDHCM', 'D23', 'CQ'),
 -- Khóa D23 – Bình Dương
-('L08', N'D23CQCNTT01-BD', 'CNTTBD',  'D23'),
+('L08', N'D23CQCNTT01-BD', 'CNTTBD',  'D23', 'CQ'),
 -- Khóa D23 – Ninh Bình
-('L09', N'D23CQCNTT01-NB', 'CNTTNB',  'D23'),
+('L09', N'D23CQCNTT01-NB', 'CNTTNB',  'D23', 'CQ'),
 -- Khóa D24 (SV sinh 2006) – Hà Nội
-('L10', N'D24CQCNTT01-HN', 'CNTT',    'D24'),
-('L11', N'D24CQATTT01-HN', 'ATTT',    'D24'),
-('L12', N'D24CQKHMT01-HN', 'KHMT',    'D24'),
-('L13', N'D24CQTTNT01-HN', 'TTNT',    'D24'),
+('L10', N'D24CQCNTT01-HN', 'CNTT',    'D24', 'CQ'),
+('L11', N'D24CQATTT01-HN', 'ATTT',    'D24', 'CQ'),
+('L12', N'D24CQKHMT01-HN', 'KHMT',    'D24', 'CQ'),
+('L13', N'D24CQTTNT01-HN', 'TTNT',    'D24', 'CQ'),
 -- Khóa D24 – Hưng Yên
-('L14', N'D24CQCNTT01-HY', 'CNTTHY',  'D24'),
+('L14', N'D24CQCNTT01-HY', 'CNTTHY',  'D24', 'CQ'),
 -- Khóa D24 – Tp. HCM
-('L15', N'D24CQCNTT01-HCM','CNTTHCM', 'D24'),
+('L15', N'D24CQCNTT01-HCM','CNTTHCM', 'D24', 'CQ'),
 -- Khóa D24 – Ninh Bình
-('L16', N'D24CQCNTT01-NB', 'CNTTNB',  'D24');
+('L16', N'D24CQCNTT01-NB', 'CNTTNB',  'D24', 'CQ');
 
 --7. Insert MonHoc
 INSERT INTO MonHoc (MaMon, TenMon, SoTinChi) VALUES
